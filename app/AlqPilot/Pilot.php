@@ -42,6 +42,12 @@ final class Pilot
     {
         echo ($id===null?'':'id: '.$id."\n").'event: '.$type."\ndata: ".json_encode($data,JSON_THROW_ON_ERROR|JSON_INVALID_UTF8_SUBSTITUTE)."\n\n";flush();
     }
+    public function page(Request $request): Response
+    {
+        if(!$this->allowed())return response()->view('alq-pilot.unavailable',['reason'=>'disabled'],404,$this->headers());
+        if(!$request->isSecure()&&!app()->environment(['local','testing']))return response()->view('alq-pilot.unavailable',['reason'=>'https'],400,$this->headers());
+        return response()->view('alq-pilot.game',[],200,$this->headers());
+    }
     public function handle(Request $request): Response
     {
         if(!$this->allowed())return $this->json(null,404);
