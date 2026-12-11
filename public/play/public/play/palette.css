@@ -1,0 +1,89 @@
+/* Strong arcade accents on dark surfaces, with one stable color per player seat. */
+:root{--gold:#ffd34f;--gold-deep:#ef9c18;--mint:#36f1bb;--sky:#50d4ff;--violet:#d0a4ff;--panel:#121b38;--muted:#e0d9ec}
+.terrain{filter:saturate(1.2)}
+.overlay.menu{background:radial-gradient(ellipse at 48% 9%,#2e176ac9,#110c34de 55%,#090b28f7 94%)}
+.audio{background:#21124aeb;border-color:#9f78de;color:#fff5eb}
+.utility button,.rules-entry{background:#332063;border-color:#a178e4;color:#fff3ff}
+.cta{background:linear-gradient(180deg,#ffdf68,#ffb725);color:#251404;border-color:#fff09b}
+.secondary{background:linear-gradient(180deg,#334da0,#233677);border-color:#739cff;color:#f6f8ff}
+.status{border-color:#9368e094}
+.arena-dialog{background:radial-gradient(ellipse at 50% 0%,#39236f,#141634 81%);border-color:#ac83ec}
+.sheet-primary{color:#1a0d39;background:#ddc2ff;border-color:#f0dfff}
+.sheet-warning{background:#64304b;border-color:#f2a56c;color:#fff1d8}
+#homeGames .game-tile{background:radial-gradient(ellipse at 50% 4%,var(--tile) 0%,#181234 86%)}
+#homeGames .tile-rps{--tile:#5b35a2;--tile-edge:#b79aff;--tile-ink:#f6e9ff}
+#homeGames .tile-c4{--tile:#144e9a;--tile-edge:#54c6ff;--tile-ink:#c2f3ff}
+#homeGames .tile-xo{--tile:#83225d;--tile-edge:#fb7cca;--tile-ink:#ffd1e9}
+#homeGames .tile-memory{--tile:#086666;--tile-edge:#36e9bc;--tile-ink:#b7ffec}
+#homeGames .tile-race{--tile:#864317;--tile-edge:#ffab56;--tile-ink:#ffe6b5}
+#homeGames .tile-boxes{--tile:#00676f;--tile-edge:#31e8e4;--tile-ink:#b4fff8}
+#homeGames .tile-sos{--tile:#5c32a3;--tile-edge:#bd8eff;--tile-ink:#efddff}
+#homeGames .tile-nim{--tile:#824222;--tile-edge:#ffac75;--tile-ink:#ffdfbc}
+#homeGames .tile-pig{--tile:#7d267a;--tile-edge:#ed78ef;--tile-ink:#ffd7fa}
+#homeGames .tile-box{--tile:#814815;--tile-edge:#ffc15d;--tile-ink:#ffecb6}
+#homeGames .tile-bluff{--tile:#60318d;--tile-edge:#cd8cf6;--tile-ink:#f4dfff}
+#homeGames .tile-hilo{--tile:#1b55a1;--tile-edge:#6fbcff;--tile-ink:#cbe9ff}
+#homeGames .tile-categories{--tile:#0b6750;--tile-edge:#50e2a8;--tile-ink:#c1ffe0}
+#homeGames .tile-potato{--tile:#8b3546;--tile-edge:#ff929d;--tile-ink:#ffdae1}
+#homeGames .tile-charades{--tile:#662f90;--tile-edge:#d48fff;--tile-ink:#f8dfff}
+#groupView{background:radial-gradient(ellipse at 76% 5%,#17486b 0%,#171e50 44%,#0b122d 96%)}
+.group-body{background:#10233d;border-color:#648aa7}
+.group-content input,.group-content select{background:#132646;border-color:#719ab4;color:#f6faff}
+.group-seat{background:#172746;border-color:#59738a}
+.group-seat.active{background:#233955;border-color:var(--seat);box-shadow:inset 0 0 0 1px var(--seat)}
+.group-turn,.group-seat,.group-boxes .owned{--seat:#32f1d2}
+.group-turn.s1,.group-seat.s1,.group-boxes .s1{--seat:#ffc735}
+.group-turn.s2,.group-seat.s2,.group-boxes .s2{--seat:#ff7ac8}
+.group-turn.s3,.group-seat.s3,.group-boxes .s3{--seat:#a6eb54}
+.group-turn.s4,.group-seat.s4{--seat:#63c0ff}
+.group-turn.s5,.group-seat.s5{--seat:#ff9266}
+.group-turn.s6,.group-seat.s6{--seat:#ca9bff}
+.group-turn.s7,.group-seat.s7{--seat:#f4f6ff}
+.group-turn,.group-seat-num,.group-boxes .box-cell.owned{color:#101b32}
+.group-boxes .dot{background:#fff8e8}
+.group-boxes .box-cell:not(.owned){background:#101d33}
+.group-boxes .edge:not(.filled)::after{background:#52748f}
+.group-boxes .edge:not(.filled):is(:focus-visible,:active)::after{background:#f7f6ff}
+.group-boxes .edge.filled::after{background:#c7d2e1}
+.group-boxes .edge.owned::after{background:var(--seat)}
+.group-boxes .edge.h.filled::after{inset:calc(50% - 3px) 0}
+.group-boxes .edge.v.filled::after{inset:0 calc(50% - 3px)}
+/* Reference-inspired royal blue, gold, emerald, cyan and violet. No added features. */
+#game{background:#080e2c}
+.overlay.setup,.overlay.results{background:radial-gradient(ellipse at 52% 0%,#183472e8,#0a1130f5 71%)}
+.overlay.menu{background:radial-gradient(ellipse at 48% 9%,#173f9bbd,#130e4dd6 43%,#080e30f7 94%)}
+.menu-card h2{color:#ffdc71;text-shadow:0 2px 0 #a8540c,0 4px 0 #5c290e,0 0 20px #ffad4866}
+.menu-card .overline,.library-label{color:#ffde89}
+.menu-card .menu-tag{color:#fff2db}
+.library-label i{background:linear-gradient(90deg,#ffc05e20,#ffd575,#ffc05e20)}
+#homeGames .tile-copy small{color:#f5f1ff}
+#modeView .mode-select,#settings .setup-card,#results .results-card,#setup .setup-card{border-color:#6695ee;background:linear-gradient(150deg,#172952f6,#0b1331fb);box-shadow:0 16px 43px #040817ba,inset 0 1px #d1dcff33}
+#passMode,#rematch{background:linear-gradient(180deg,#7cf258,#31b840);color:#0a220f;border-color:#a7ff83;box-shadow:0 0 17px #43dd5240,inset 0 1px #ebffd6b0}
+#trainMode{background:linear-gradient(180deg,#633ecb,#382181);border-color:#c598ff;box-shadow:0 0 16px #a264ff44}
+#btMode,#endMenu,#settingsBack,#resultsBack{background:linear-gradient(180deg,#185ac7,#10438e);border-color:#58beff;box-shadow:0 0 15px #3dacff38}
+.bt-entry,.bt-dialog{border-color:#4a93cf;background:#142b54;color:#f7faff}
+.bt-entry>span:first-child{color:#6bebff;background:#124878}
+.lang-list{border-color:#678dc7}.lang-list label{background:#192d59}.lang-list input{accent-color:#ffc735}
+.pick.rock{border-color:#56c5ff;box-shadow:0 0 20px #2fa8ff68,inset 0 0 11px #449fff3b}
+.pick.paper{border-color:#64f49f;box-shadow:0 0 20px #47ff9955,inset 0 0 11px #55f0a443}
+.pick.scissors{border-color:#ffce50;box-shadow:0 0 20px #ffb92766,inset 0 0 11px #ffb93d43}
+#matchEnd{background:radial-gradient(ellipse at 50% 30%,#4d236bf5,#0c1436 70%)}
+.final-score{border-color:#bb97ff90;background:#111e47}
+#matchEnd .ribbon:not(.tie){background:linear-gradient(#ef505d,#af1839);box-shadow:0 4px 20px #d9215866}
+/* Finite transform/opacity motion; never animate the whole board on every move. */
+@keyframes panel-arrive{from{opacity:.72;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes art-arrive{0%{transform:translateY(6px) scale(.92)}70%{transform:translateY(-2px) scale(1.035)}100%{transform:none}}
+@keyframes turn-arrive{from{opacity:.75;scale:.985}to{opacity:1;scale:1}}
+@keyframes edge-arrive{0%{transform:scale(.68);opacity:.62}100%{transform:none;opacity:1}}
+@keyframes trophy-arrive{0%{opacity:.65;transform:translateY(10px) scale(.88)}64%{opacity:1;transform:translateY(-4px) scale(1.08)}100%{transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .overlay:not([hidden])>.modal,.arena-dialog[open] .arena-sheet,.bt-dialog[open] .bt-card{animation:panel-arrive .24s cubic-bezier(.2,.65,.3,1) both}
+ #menu:not([hidden]) .crown,#modeView:not([hidden]) #modeArt,#game:not(.menu-open) #titleArt{animation:art-arrive .37s ease-out both}
+ #matchEnd:not([hidden]) .trophy{animation:trophy-arrive .48s ease-out both}
+ .group-turn{animation:turn-arrive .16s ease-out both}
+ .group-boxes .edge.just-drawn::after{animation:edge-arrive .16s ease-out both}
+ .game-tile,.cta,.secondary,.rules-entry,.audio,.pick{transition:scale .12s ease,filter .15s ease}
+ .game-tile:active,.cta:active,.secondary:active,.rules-entry:active,.audio:active,.pick:active{scale:.97;filter:brightness(1.13)}
+ @media(hover:hover){.game-tile:hover img{transform:translateY(-2px)}.game-tile img{transition:transform .17s ease}}
+}
+@media(prefers-reduced-motion:reduce){.overlay>.modal,.arena-sheet,.bt-card,.group-turn,.edge::after,.trophy,.crown,#modeArt,#titleArt,#flash,.flaticon,.flaticon *{animation:none!important;transition:none!important}}
