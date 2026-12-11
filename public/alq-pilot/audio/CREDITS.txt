@@ -1,0 +1,72 @@
+Audio bundled in العاب القناص / AlQannas Games
+=============================================
+
+paper-crumple.mp3
+  "Crumpling Paper" by OwlStorm (Ashe Kirk / Owlish Media), Freesound #151231
+  Source:  https://freesound.org/people/OwlStorm/sounds/151231/
+  License: Creative Commons 0 (CC0), public domain — "All my sounds are now CC0"
+  Changes: trimmed to 1.85 s, loudness-normalized
+
+scissors-snip.mp3
+  "SCISSORS" by SamuelGremaud, Freesound #437632
+  Source:  https://freesound.org/people/SamuelGremaud/sounds/437632/
+  License: Creative Commons 0 (CC0), public domain
+  Changes: excerpt (0.25 s - 1.50 s), loudness-normalized
+
+rock-smash.mp3
+  "Rock Smash" by NeoSpica, Freesound #512243
+  Source:  https://freesound.org/people/NeoSpica/sounds/512243/
+  License: Creative Commons 0 (CC0), public domain
+  Changes: excerpt (0.33 s - 1.43 s), loudness-normalized
+
+music-desert-city.mp3
+  "Desert City" by Kevin MacLeod (incompetech.com)
+  Source:  https://incompetech.com/music/royalty-free/mp3-royaltyfree/Desert%20City.mp3
+  License: Creative Commons: By Attribution 4.0
+           https://creativecommons.org/licenses/by/4.0/
+  Credit is shown in the app menu, as the license requires.
+  Changes: loudness-normalized, re-encoded at 128 kbps
+
+tie-rock.mp3
+  "Stone hit" by CamoMano, Freesound #431019
+  Source:  https://freesound.org/people/CamoMano/sounds/431019/
+  License: Creative Commons 0 (CC0), public domain
+  Changes: loudness-normalized
+  Used for: rock vs rock tie (two stones clashing)
+
+tie-scissors.mp3
+  "metal_clang.mp3" by FairCashew, Freesound #684135
+  Source:  https://freesound.org/people/FairCashew/sounds/684135/
+  License: Creative Commons 0 (CC0), public domain
+  Changes: loudness-normalized
+  Used for: scissors vs scissors tie (metal clang)
+
+tie-paper.mp3
+  "Paper Rustle" by BenjaminNelan, Freesound #353125
+  Source:  https://freesound.org/people/BenjaminNelan/sounds/353125/
+  License: Creative Commons 0 (CC0), public domain
+  Changes: trimmed to 1.1 s with a short fade, loudness-normalized
+  Used for: paper vs paper tie (paper rustle)
+
+fanfare.mp3
+  "Game Success Fanfare Short" by el_boss, Freesound #677858
+  Source:  https://freesound.org/people/el_boss/sounds/677858/
+  License: Creative Commons 0 (CC0), public domain
+  Changes: loudness-normalized
+  Used for: winning a match (either game)
+
+disc-drop.mp3
+  "Poker Chip Drop" by Za-Games, Freesound #540369
+  Source:  https://freesound.org/people/Za-Games/sounds/540369/
+  License: Creative Commons 0 (CC0), public domain
+  Changes: loudness-normalized
+  Used for: dropping a disc in Connect Four (الأربعة تربح)
+
+0.6.0 arcade cues: arcade-tap.wav, arcade-point.wav, arcade-miss.wav, arcade-signal.wav.
+Original project-generated waveform samples; no third-party recordings used.
+Rebuild with tests/generate-arcade.py. The generated sounds may be reused under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+music-blue-courtyard.mp3 and music-golden-arcade.mp3
+  "Blue Courtyard" and "Golden Arcade", original instrumental tracks for AlQannas Games.
+  Offline synthesis sources are in tests/generate-music.py.

@@ -1,0 +1,32 @@
+/* Floating instructions and Back prompts follow the arcade's dark, gold-accented UI. */
+.arena-dialog{width:min(calc(100% - 32px),384px);max-height:calc(100dvh - 32px);margin:auto;padding:0;overflow:auto;overscroll-behavior:contain;border:1px solid #bfa5e974;border-radius:22px;background:radial-gradient(ellipse at 50% 0%,#2e2558,#151731 74%);color:#fff2dc;box-shadow:0 18px 65px #050419d9;font-family:inherit;text-align:start}
+.arena-dialog::backdrop{background:#080919c7;backdrop-filter:blur(3px)}
+.arena-sheet{display:grid;gap:15px;padding:clamp(16px,5.6vw,23px)}
+.dialog-lead{display:flex;align-items:center;gap:12px;min-width:0}
+.dialog-lead img,.dialog-icon{inline-size:58px;block-size:54px;flex:0 0 auto;object-fit:contain;background:#100d2a8c;border:1px solid #b596f250;border-radius:12px}
+.dialog-lead img{padding:4px}
+.dialog-icon{display:grid;place-items:center;color:#ffcc80}
+.dialog-icon svg{width:28px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.dialog-kicker{display:block;font-size:11px;font-weight:800;line-height:1.35;color:#cdbbf7}
+.arena-sheet h2{font-size:clamp(19px,6vw,25px);line-height:1.25;margin:3px 0 0;overflow-wrap:anywhere}
+.arena-sheet p{font-size:14px;line-height:1.7;color:#e7ddf1;margin:0}
+.arena-sheet p.dialog-aside{padding:7px 10px;background:#ffce7b15;border-radius:8px;color:#ffe2aa;font-size:12px}
+.sheet-actions,.play-nav{display:flex;gap:8px}
+.sheet-actions>*{flex:1;min-width:0}
+.sheet-primary,.sheet-warning,.rules-entry{font-family:inherit;min-height:44px;padding:7px 10px;border:1px solid #b89bf17d;border-radius:10px;font-size:13px;font-weight:800;line-height:1.3;cursor:pointer}
+.sheet-primary{color:#1b1234;background:#e4d6ff;border-color:#eee1ff}
+.sheet-warning{color:#ffe1b0;background:#523144;border-color:#fbba78a0}
+.arena-dialog button:focus-visible{outline:2px solid #fff1cc;outline-offset:2px}
+.rules-entry{color:#e8dbff;background:#272047;border-color:#a485d88c}
+.play-nav{justify-content:center;align-items:center;flex-wrap:wrap}
+.play-nav .rules-entry,.play-nav .home{margin-block:0}
+.play-nav .home{min-height:44px}
+.mode-select .rules-entry,.setup-card .rules-entry{width:100%;margin:0 0 6px}
+.group-nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:stretch}
+.group-nav .home{min-height:44px}
+
+#rulesText{white-space:pre-line;overflow-wrap:anywhere}
+
+.arc-grid.memory button.picture:not([data-theme=planets]){background:#fff5df;padding:1px}.arc-grid.memory button.picture:not([data-theme=planets]) img{border-radius:5px;filter:none}.arc-grid.memory button.picture.matched:not([data-theme=planets]){border:2px solid #76f59f;background:#173f36}.memory .picture.matched img{opacity:.78}
+
+.play-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.play-nav .rules-entry,.game-library-return{width:100%;min-height:44px}.game-library-return{border:1px solid #8396bb;background:#1e2c4f;border-radius:12px;color:#f4f6ff;font-weight:800;font-size:13px;text-decoration:none}.mode-select .game-library-return{min-height:44px}
